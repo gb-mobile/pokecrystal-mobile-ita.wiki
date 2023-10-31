@@ -1,38 +1,3 @@
-	text "Chissà quante"
-	line "specie di #MON"
-	para "esistono al"
-	line "mondo!"
-	para "Tre anni fa, il"
-	line "PROF.OAK ne aveva"
-	cont "calcolato 150."`
-#
-	text "Chissà quante"
-	line "specie di #MON"
-	para "esistono al"
-	line "mondo!"
-	para "Tre anni fa, il"
-	line "PROF.OAK ne aveva"
-	para "calcolati 150"
-	line "tipi differenti."`
-#
-	text "Contiene"
-	line "DRAGOSPIRO."
-	para "No, non ha nulla"
-	line "a che fare col mio"
-	cont "respiro."
-	para "Se non la vuoi"
-	line "puoi anche non"
-	cont "prenderla."`
-#
-	text "Contiene"
-	line "DRAGOSPIRO."
-	para "No, non ha nulla"
-	line "a che fare col mio"
-	cont "respiro."
-	para "Se non lo vuoi"
-	line "puoi anche non"
-	cont "prenderlo."`
-#
 	text_ram wStringBuffer2
 	text ":"
 	line "in tutto fa"
