@@ -377,14 +377,6 @@ db "Restituisce al"
 	text "Non hai abbastanza"
 	line "spazio."`
 #
-	text "Ma sei forte!"`
-#
-	text "Sì, sei forte!"`
-#
-	text "MILTANK: Muuu!"`
-#
-	text "MILTANK: MUUU!"`
-#
 	text "<……>"
 	line "<……>"`
 #
