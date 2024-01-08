@@ -256,17 +256,11 @@
 	line "e presento con"
 	cont "il PROF.OAK!"`
 #
-	text "Lotteremo di nuovo"
-	line "prima o poi!"`
-#
 	text "Non hai un"
 	line "SALVADANAIO!"`
 #
 	text "Come? Ti manca il"
 	line "SALVADANAIO."`
-#
-	text "Prima o poi"
-	line "ti risfido, ok?"`
 #
 	text "Arrivederci!"`
 #
