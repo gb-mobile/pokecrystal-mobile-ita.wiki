@@ -1,14 +1,4 @@
 #
-	text "Scegli il #MON"
-	line "che vuoi usare per"
-	para "la Gara, e poi"
-	line "ritorna qui."`
-#
-	text "Allora ritorna"
-	line "quando avrai"
-	para "scelto il #MON"
-	line "da usare in gara."`
-#
 	text "OAK: <PLAYER>!"
 	line "Questo non è il"
 	cont "momento adatto!"`
