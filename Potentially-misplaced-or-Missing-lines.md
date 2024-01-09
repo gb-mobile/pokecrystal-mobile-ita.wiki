@@ -1,16 +1,4 @@
 #
-	text "OAK: <PLAYER>!"
-	line "Questo non è il"
-	cont "momento adatto!"`
-#
-	text "OAK: <PLAYER>! Non"
-	line "puoi usare quello"
-	cont "strumento ora!"`
-#
-	text "OAK: <PLAYER>!"
-	line "Questo non è il"
-	cont "momento opportuno!"`
-#
 	text "Mi han detto di"
 	line "darti questo se"
 	cont "ti vedevo!"`
