@@ -36,11 +36,6 @@
 	cont "3ºP PRODUZIONE"
 	cont "4ºP UFFICIO DEL"
 	cont " DIRETTORE"`
-`.NoYes_MenuData:
-	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
-	db 2 ; items
-	db "NO@"
-	db "SÌ@"`
 #
 	text "Forse un #MON"
 	line "può spostarlo."
@@ -86,11 +81,6 @@
 	para "Per stampare un"
 	line "MESSAGGIO, aprilo"
 	cont "e premi START!"`
-`.NoYes_MenuData:
-	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
-	db 2
-	db "NO@"
-	db "SÌ@"`
 #
 	text "Vuoi dare un"
 	line "soprannome a"
@@ -231,8 +221,6 @@
 	text "Vuoi annullare la"
 	line "sfida nella SALA"
 	cont "LOTTA?"`
-`UseOnWhichPKMNString:
-	db "Usare su quale <PK><MN>?@"`
 #
 	text "Presentato da LORI"
 	line "e il PROF.OAK!"`
@@ -276,8 +264,6 @@ db "Attacco che può"
 #
 db "Un attacco che può"
 	next "causare paralisi.@"`
-`UseOnWhichPKMNString:
-	db "Quale <PK><MN>?@"`
 #
 db "1ºturno: Prepara"
 	next "2ºturno: Attacca@"`
@@ -365,10 +351,6 @@ db "Restituisce al"
 	text "Ecco a te!"`
 #
 	text "Ecco qui!"`
-`.Where:
-	db "Dove?@`
-`String_MoveWhere:
-	db "Dove?@`
 #
 	text "È ok?"`
 #
@@ -386,10 +368,6 @@ db "Restituisce al"
 	text "Come?"`
 #
 	text "Cosa?"`
-`.CancelString:
-	db "ESCI@"`
-`.CancelString:
-	db "ESCI@"`
 #
 	text "Acc…"`
 #
