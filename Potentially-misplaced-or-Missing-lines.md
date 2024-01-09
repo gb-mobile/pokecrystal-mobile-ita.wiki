@@ -1,32 +1,3 @@
-	text "Buttare @"
-	text_decimal wItemQuantityChange, 1, 2
-	text_start
-	line "@"
-	text_ram wStringBuffer2
-	text "?"`
-#
-	text_ram wStringBuffer2
-	text ":"
-	line "ne butti @"
-	text_decimal wItemQuantityChange, 1, 2
-	text "?"`
-#
-	text "Sì, pronto. Parli"
-	line "con @"
-	text_ram wStringBuffer3
-	text "."
-	para "<PLAY_G>? Ciao!"`
-#
-	text "Sì, pronto."
-	line "Qui è @"
-	text_ram wStringBuffer3
-	text "."
-	para "<PLAY_G>? Ciao!"`
-#
-	text "Forse un #MON"
-	line "può spostarlo."
-	para "Vuoi usare"
-	line "FORZA?"`
 #
 	text "Scegli il #MON"
 	line "che vuoi usare per"
@@ -67,12 +38,6 @@
 	line "@"
 	text_ram wStringBuffer3
 	text "."`
-#
-	text "T'aspettavo! Dai,"
-	line "lottiamo!"`
-#
-	text "Ehi, ti aspettavo!"
-	line "Ora lottiamo, dai!"`
 #
 	text "Mi han detto di"
 	line "darti questo se"
@@ -171,12 +136,6 @@
 	text "Sono la DJ LORI,"
 	line "e presento con"
 	cont "il PROF.OAK!"`
-#
-	text "Posso vedere il"
-	line "BIGLIETTO NAVE?"`
-#
-	text "Posso vedere il"
-	line "BIGL.NAVE?"`
 #
 	text "Forse un #MON"
 	line "è in grado di"
