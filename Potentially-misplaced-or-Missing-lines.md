@@ -265,10 +265,6 @@ db "Restituisce al"
 	text "Non ti bastano"
 	line "i soldi."`
 #
-	text "Arrivederci!"`
-#
-	text "Arrivederci."`
-#
 	text "<……>"
 	line "<……>"`
 #
