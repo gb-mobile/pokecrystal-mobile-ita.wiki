@@ -172,10 +172,6 @@
 	line "e presento con"
 	cont "il PROF.OAK!"`
 #
-	text "Arrivederci!"`
-#
-	text "Arrivederci."`
-#
 	text "Posso vedere il"
 	line "BIGLIETTO NAVE?"`
 #
