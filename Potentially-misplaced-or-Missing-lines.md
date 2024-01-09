@@ -1,9 +1,3 @@
-db "1ºturno: Prepara"
-	next "2ºturno: Attacca@"`
-#
-db "1ºturno: Carica"
-	next "2ºturno: Attacco@"`
-#
 db "Può far addormen-"
 	next "tare il nemico.@"`
 #
