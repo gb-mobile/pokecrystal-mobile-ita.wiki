@@ -23,20 +23,6 @@
 	text "."
 	para "<PLAY_G>? Ciao!"`
 #
-	text "PT RECEPTION"
-	line "1ºP VENDITA"
-	para "2ºP PERSONALE"
-	line "3ºP PRODUZIONE"
-	para "4ºP UFFICIO DEL"
-	line " DIRETTORE"`
-#
-	text "PT RECEPTION"
-	line "1ºP VENDITA"
-	cont "2ºP PERSONALE"
-	cont "3ºP PRODUZIONE"
-	cont "4ºP UFFICIO DEL"
-	cont " DIRETTORE"`
-#
 	text "Forse un #MON"
 	line "può spostarlo."
 	para "Vuoi usare"
