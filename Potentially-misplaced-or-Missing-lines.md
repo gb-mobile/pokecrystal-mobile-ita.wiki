@@ -382,7 +382,6 @@ db "Restituisce al"
 	text "Partenza!"`
 #
 	text "Via!"`
-`.WednesdayText: db "MERCOLEDÌ@"`
 #
 	text "Come?"`
 #
