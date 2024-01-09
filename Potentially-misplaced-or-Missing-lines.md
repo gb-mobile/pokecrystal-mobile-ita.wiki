@@ -10,10 +10,6 @@ db "1ºturno: Prepara"
 db "1ºturno: Carica"
 	next "2ºturno: Attacco@"`
 #
-	text "No, abbiamo perso!"`
-#
-	text "Che sconfitta!"`
-#
 db "Può far addormen-"
 	next "tare il nemico.@"`
 #
