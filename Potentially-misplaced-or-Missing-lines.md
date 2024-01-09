@@ -269,32 +269,11 @@ db "Restituisce al"
 #
 	text "Arrivederci."`
 #
-	text "Non hai posto."`
-#
-	text "Non hai abbastanza"
-	line "spazio."`
-#
 	text "<……>"
 	line "<……>"`
 #
 	text "…"
 	line "…"`
-#
-	text "Ecco a te!"`
-#
-	text "Ecco qui!"`
-#
-	text "È ok?"`
-#
-	text "Va bene?"`
-#
-	text "Partenza!"`
-#
-	text "Via!"`
-#
-	text "Come?"`
-#
-	text "Cosa?"`
 #
 	text "Acc…"`
 #
