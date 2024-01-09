@@ -181,13 +181,6 @@
 	line "BALL che servono"
 	cont "per la Gara."`
 #
-	text "PIAZZA MONTELUNA"
-	para "Si prega di salire"
-	line "le scale."`
-#
-	text "PIAZZA MONTELUNA"
-	line "Salire le scale."`
-#
 	text "C'è un grosso buco"
 	line "nella parete!"`
 #
@@ -232,11 +225,6 @@
 	line "può spostarlo."`
 #
 	text "Non hai spazio."`
-#
-	text "Che cosa vuoi"
-	line "fare?"`
-#
-	text "Cosa vuoi fare?"`
 #
 db "Attacco che può"
 	next "causare paralisi.@"`
