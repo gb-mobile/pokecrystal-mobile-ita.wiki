@@ -1,18 +1,3 @@
-	text_ram wStringBuffer2
-	text ":"
-	line "in tutto fa"
-	cont "¥@"
-	text_decimal hMoneyTemp, 3, 6
-	text "."`
-#
-	text_decimal wItemQuantityChange, 1, 2
-	text " @"
-	text_ram wStringBuffer2
-	text ":"
-	line "spendi ¥@"
-	text_decimal hMoneyTemp, 3, 6
-	text "."`
-#
 	text "Buttare @"
 	text_decimal wItemQuantityChange, 1, 2
 	text_start
