@@ -1,9 +1,3 @@
-	text "#MON!"
-	line "RADIO #MON!"`
-#
-	text "#MON!"
-	line "RADIO #MON…"`
-#
 	text "Ma <PLAYER> non"
 	line "può trasportare"
 	cont "altri strumenti."`
@@ -24,13 +18,6 @@
 	text "Vuoi annullare la"
 	line "sfida nella SALA"
 	cont "LOTTA?"`
-#
-	text "Presentato da LORI"
-	line "e il PROF.OAK!"`
-#
-	text "Sono la DJ LORI,"
-	line "e presento con"
-	cont "il PROF.OAK!"`
 #
 	text "Forse un #MON"
 	line "è in grado di"
