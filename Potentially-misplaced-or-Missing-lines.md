@@ -58,16 +58,6 @@
 	line "Questo non è il"
 	cont "momento opportuno!"`
 #
-	text "CONSIGLI UTILI"
-	para "Vuoi stampare un"
-	line "MESSAGGIO? Aprilo"
-	cont "e premi START!"`
-#
-	text "CONSIGLI UTILI"
-	para "Per stampare un"
-	line "MESSAGGIO, aprilo"
-	cont "e premi START!"`
-#
 	text "Vuoi dare un"
 	line "soprannome a"
 	cont "@"
