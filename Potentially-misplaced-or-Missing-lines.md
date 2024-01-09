@@ -21,16 +21,6 @@
 	line "Questo non è il"
 	cont "momento opportuno!"`
 #
-	text "<PLAYER> trova"
-	line "@"
-	text_ram wStringBuffer3
-	text "!"`
-#
-	text "<PLAYER> trova"
-	line "@"
-	text_ram wStringBuffer3
-	text "."`
-#
 	text "Mi han detto di"
 	line "darti questo se"
 	cont "ti vedevo!"`
