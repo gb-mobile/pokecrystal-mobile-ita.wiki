@@ -1,12 +1,4 @@
 #
-	text "Mi han detto di"
-	line "darti questo se"
-	cont "ti vedevo!"`
-#
-	text "Mi hanno detto di"
-	line "darti questo, se"
-	cont "ti vedevo!"`
-#
 	text "Ti terremo noi gli"
 	line "altri #MON"
 	cont "durante la gara."`
