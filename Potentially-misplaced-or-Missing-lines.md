@@ -1,33 +1,3 @@
-	text "Ma <PLAYER> non"
-	line "può trasportare"
-	cont "altri strumenti."`
-#
-	text "Ma <PLAYER> non"
-	line "può trasportare"
-	cont "altri strumenti!"`
-#
-	text "C'è un grosso buco"
-	line "nella parete!"`
-#
-	text "C'è un grosso buco"
-	line "nella parete."`
-#
-	text "Annulli la sfida"
-	line "nella SALA LOTTA?"`
-#
-	text "Vuoi annullare la"
-	line "sfida nella SALA"
-	cont "LOTTA?"`
-#
-	text "Forse un #MON"
-	line "è in grado di"
-	cont "spostarlo."`
-#
-	text "Forse un #MON"
-	line "può spostarlo."`
-#
-	text "Non hai spazio."`
-#
 db "Attacco che può"
 	next "causare paralisi.@"`
 #
@@ -49,13 +19,6 @@ db "Può far addormen-"
 #
 db "Può far addor-"
 	next "mentare il nemico.@"`
-#
-	text "Forse un #MON"
-	line "è in grado di"
-	cont "frantumarla."`
-#
-	text "Forse un #MON"
-	line "può frantumarla."`
 #
 	text "Ho fatto del mio"
 	line "meglio! Pazienza!"`
