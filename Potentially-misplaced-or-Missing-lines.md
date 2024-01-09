@@ -9,14 +9,6 @@
 	para "scelto il #MON"
 	line "da usare in gara."`
 #
-	text "Prossimamente: il"
-	line "#MON TALK"
-	cont "del PROF.OAK!"`
-#
-	text "Il #MON TALK"
-	line "del PROF.OAK! Non"
-	cont "perdetevelo!"`
-#
 	text "OAK: <PLAYER>!"
 	line "Questo non è il"
 	cont "momento adatto!"`
@@ -210,15 +202,6 @@ db "Restituisce 20 PS"
 #
 db "Restituisce al"
 	next "#MON 20 PS.@"`
-#
-	text "Non hai abbastanza"
-	line "denaro."`
-#
-	text "Non hai abbastanza"
-	line "soldi."`
-#
-	text "Non ti bastano"
-	line "i soldi."`
 #
 	text "<……>"
 	line "<……>"`
