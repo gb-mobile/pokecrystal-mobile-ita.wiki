@@ -165,13 +165,6 @@
 	text "#MON!"
 	line "RADIO #MON…"`
 #
-	text "Un distributore:"
-	line "ecco i prodotti."`
-#
-	text "Un distributore"
-	line "automatico:"
-	cont "vediamo cosa c'è!"`
-#
 	text "Ma <PLAYER> non"
 	line "può trasportare"
 	cont "altri strumenti."`
