@@ -274,7 +274,3 @@ db "Restituisce al"
 #
 	text "…"
 	line "…"`
-#
-	text "Acc…"`
-#
-	text "Che sfortuna…"`
