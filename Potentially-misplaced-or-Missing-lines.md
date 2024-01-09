@@ -173,14 +173,6 @@
 	line "può trasportare"
 	cont "altri strumenti!"`
 #
-	text "Ecco qui le PARK"
-	line "BALL per la"
-	cont "Gara."`
-#
-	text "Ecco le PARK"
-	line "BALL che servono"
-	cont "per la Gara."`
-#
 	text "C'è un grosso buco"
 	line "nella parete!"`
 #
