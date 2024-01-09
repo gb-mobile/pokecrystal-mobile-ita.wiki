@@ -55,9 +55,3 @@ db "Restituisce 20 PS"
 #
 db "Restituisce al"
 	next "#MON 20 PS.@"`
-#
-	text "<……>"
-	line "<……>"`
-#
-	text "…"
-	line "…"`
