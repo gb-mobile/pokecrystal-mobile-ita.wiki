@@ -172,12 +172,6 @@
 	line "e presento con"
 	cont "il PROF.OAK!"`
 #
-	text "Non hai un"
-	line "SALVADANAIO!"`
-#
-	text "Come? Ti manca il"
-	line "SALVADANAIO."`
-#
 	text "Arrivederci!"`
 #
 	text "Arrivederci."`
@@ -293,11 +287,6 @@ db "Restituisce al"
 	text "È ok?"`
 #
 	text "Va bene?"`
-#
-	text "Lo sapevo…"`
-#
-	text "Sapevo che avrei"
-	line "perso…"`
 #
 	text "Partenza!"`
 #
