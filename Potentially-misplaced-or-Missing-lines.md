@@ -1,9 +1,3 @@
-db "Attacco che può"
-	next "causare paralisi.@"`
-#
-db "Un attacco che può"
-	next "causare paralisi.@"`
-#
 db "1ºturno: Prepara"
 	next "2ºturno: Attacca@"`
 #
