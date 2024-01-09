@@ -58,17 +58,6 @@
 	line "Questo non è il"
 	cont "momento opportuno!"`
 #
-	text "Vuoi dare un"
-	line "soprannome a"
-	cont "@"
-	text_ram wStringBuffer1
-	text "?"`
-#
-	text "Dai un soprannome"
-	line "a @"
-	text_ram wStringBuffer1
-	text "?"`
-#
 	text "<PLAYER> trova"
 	line "@"
 	text_ram wStringBuffer3
